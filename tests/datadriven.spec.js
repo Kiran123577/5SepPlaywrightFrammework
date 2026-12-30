@@ -19,3 +19,6 @@ for (const [key, user] of Object.entries(users)) {
         expect(await inventoryPage.isLoaded()).toBeTruthy();
     });
 }
+
+
+
